@@ -2,6 +2,22 @@
 
 All notable changes to the **Layout CCR (Alt-1) with Cover Kolom** CAD project are recorded here.
 
+## [1.1.0] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
+### Added
+- Created branch `feat/layout-options-monitor-safety` from `main` before introducing layout redesigns.
+- Added architectural layers `A-PARTITION` (monitor-backing spines/backdrops) and `A-EQUIP` (TV Wall, printer, credenza zones).
+- Drafted 8 distinct, 100% monitor-safe CAD layout options (`options/opsi-1-*` through `options/opsi-8-*`, each exported as `.dwg`, `.dxf`, and `.png`) eliminating open-back monitor fall risk:
+  - Opsi 1: Bung Tomo L-Island (Back-to-Back)
+  - Opsi 2: Full Perimeter Wall-Backed (100% Dinding)
+  - Opsi 3: Cover-Kolom Spine Island (Back-to-Back)
+  - Opsi 4: Alt-1 U-Console + Partisi Backdrop 120cm
+  - Opsi 5: Central Core-Spine Pod (U-Terbalik)
+  - Opsi 6: Mission Control (Tiered + Video Wall)
+  - Opsi 7: Twin Peninsula + Supervisor Kolom
+  - Opsi 8: High-Capacity 3x2 Island + Perimeter (16 Meja)
+- Generated `options/comparison-all-8-options.png` 4×2 side-by-side visual comparison grid.
+- Updated `README.md`, `ARCHITECTURE.md`, and `TODO.md` with option specs and selection checklist.
+
 ## [1.0.0] - 2026-12-17
 ### Added
 - Created metric CAD floor plan via CADCraft MCP matching reference layout `Layout CCR (Alt- 1) with Cover Kolom (skala 1:100)`.

@@ -38,12 +38,23 @@
 | `A-DIM` | `#A52A2A` | Continuous | 0.13 | Linear dimensions (`ARCH_MM` dimstyle, green text) |
 | `A-ANNO-TEXT` | ACI 7 | Continuous | 0.25 | Room labels, zone labels, title block |
 | `A-BOUNDARY` | `#0000FF` | DASHED | 0.70 | Project scope boundary box |
+| `A-PARTITION` | `#1F4E79` | Continuous | 0.35 | Protective monitor-backing partitions, spines, and core boxes |
+| `A-EQUIP` | `#0066CC` | Continuous | 0.25 | TV Wall, printer stations, credenza/storage zones |
 
 ## 4. Reusable Blocks
-- `CHAIR`: Office chair (`580 × 550` mm) facing `+Y` at `rotation = 0°`, inserted 14 times across CCR EKPOR (5), CCR IMPOR (5), and bottom/right stations (4).
+- `CHAIR`: Office chair (`580 × 550` mm) facing `+Y` at `rotation = 0°`, inserted across all CCR EKPOR, CCR IMPOR, and Support/Alt stations.
 
-## 5. Generated Artifacts
-- `layout-ccr-alt1-cover-kolom.dwg` — Native DWG drawing
-- `layout-ccr-alt1-cover-kolom.dxf` — Interoperable DXF drawing
-- `layout-ccr-alt1-cover-kolom.pdf` — Exported PDF sheet
-- `layout-ccr-alt1-cover-kolom.png` — 1800×1800 rendered preview
+## 5. Monitor-Safe Redesign Options (`options/`)
+All 8 options on branch `feat/layout-options-monitor-safety` eliminate open-back freestanding monitors while respecting the `150 mm` walls, `1050 × 1050 mm` Cover Kolom, and all 3 `900 mm` inward/outward door swing arcs:
+1. `opsi-1-bung-tomo-back-to-back` — Back-to-back L-island anchored to left wall (4+4 island + 1 L-wing + printer) + 5 top wall desks.
+2. `opsi-2-full-perimeter-wall` — 100% perimeter wall-backed (5 top, 4 left, 3 bottom, 2 right + corner printer); open center circulation.
+3. `opsi-3-cover-kolom-spine` — Vertical back-to-back island anchored to Cover Kolom south face (3 west + 2 east + 1 spare/printer) + perimeter desks.
+4. `opsi-4-alt1-backdrop-partition` — Preserves Alt-1 curved U-console with a `120 mm` thick, `1200 mm` high rear protective backdrop partition.
+5. `opsi-5-central-core-spine-pod` — Outward-facing 5-desk pod wrapping a `2400 × 350 mm` Core Spine (CPU/UPS/cable enclosure) + perimeter desks.
+6. `opsi-6-mission-control-tiered` — North-facing Mission Control rows toward north TV Wall (IMPORT/EXPORT) with a `120 mm` protective front partition behind CCR IMPOR.
+7. `opsi-7-twin-peninsula-kolom` — Dual symmetric `2400 mm` back-to-back peninsulas (`1050 mm` central aisle) + Supervisor desk backed onto Cover Kolom + south credenza/printer zone.
+8. `opsi-8-high-capacity-3x2-island` — High-capacity 16-desk layout (5 top + 6 center 3×2 back-to-back island + 5 perimeter) with full 360° circulation (`1125 mm` side aisles).
+
+## 6. Generated Artifacts
+- Base (`main`): `layout-ccr-alt1-cover-kolom.{dwg,dxf,pdf,png}`
+- Options (`options/`): `opsi-1-*` through `opsi-8-*` (`.dwg`, `.dxf`, `.png`) + `comparison-all-8-options.png`
