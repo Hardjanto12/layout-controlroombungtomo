@@ -1,0 +1,17 @@
+# CAD temporary & backup files
+*.bak
+*.sv$
+*.dwl
+*.dwl2
+*.cadcraft-lock
+*.tmp
+plot.log
+
+# Environment & secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
