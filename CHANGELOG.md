@@ -2,6 +2,18 @@
 
 All notable changes to the **Layout CCR (Alt-1) with Cover Kolom** CAD project are recorded here.
 
+## [1.3.0] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
+### Added
+- Drafted 6 new **Open-Plan / Freestanding** CAD layout options (`options/opsi-15-*` through `options/opsi-20-*`, each exported as `.dwg`, `.dxf`, and `2400×2400 px` `.png`) without modifying any existing Options 1–14, bringing the total to **20 options**:
+  - Opsi 15: 3-Tier Open Mission Control (Semua Hadap Utara)
+  - Opsi 16: Curved ATC Amphitheater (Terbuka Hadap Utara)
+  - Opsi 17: Supervisor-Centric Command Arena (Terbuka)
+  - Opsi 18: Diagonal Echelon Rows (Miring 25 Derajat)
+  - Opsi 19: Face-to-Face Open Courtyard Pods
+  - Opsi 20: Pentagon 360-deg Roundtable Island (Terbuka)
+- Generated Ultra-HD comparison sheets: `options/comparison-opsi-15-to-20.png` (`7440×4980 px`) and `options/comparison-all-20-options.png` (`10360×8300 px`).
+- Updated `README.md` and `ARCHITECTURE.md` to document both Monitor-Safe (Opsi 1–14) and Open-Plan (Opsi 15–20) option sets.
+
 ## [1.2.0] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
 ### Added
 - Drafted 6 additional monitor-safe CAD layout options (`options/opsi-9-*` through `options/opsi-14-*`, each exported as `.dwg`, `.dxf`, and `2400×2400 px` `.png`), bringing the total to **14 options**:

@@ -61,7 +61,15 @@ All 14 options on branch `feat/layout-options-monitor-safety` eliminate open-bac
 13. `opsi-13-perimeter-briefing-table` — 100% perimeter wall-backed workstations + central rounded `1400 × 900 mm` Shift Handover / Briefing Table with 4 chairs.
 14. `opsi-14-west-videowall-vertical` — Rotated west-facing orientation utilizing the unobstructed `4.4 m` left wall for a `4.1 m` Video Wall, with 5 vertical IPS IMPOR desks backed by a `120 mm` partition and a `1650 mm` central corridor.
 
+### Open-Plan / Freestanding Options (No Rear Monitor-Backing Constraint — `opsi-15` to `opsi-20`)
+15. `opsi-15-open-3tier-mission-control` — 3 open north-facing tiers so all 14 operators (IPS EKSPOR, IPS IMPOR, Support/Alt) face the north TV Wall with unobstructed sightlines.
+16. `opsi-16-curved-atc-amphitheater` — 5-desk curved ATC amphitheater (0°–40°) facing north TV Wall without rear partitions.
+17. `opsi-17-supervisor-command-arena` — Wide freestanding horseshoe arena for IPS IMPOR with a central Supervisor / SPV command desk overlooking all 10 IPS screens.
+18. `opsi-18-diagonal-echelon-rows` — 2 parallel diagonal banks (2+3 desks rotated 25° CCW) reducing glare and enabling fast diagonal circulation.
+19. `opsi-19-face-to-face-courtyard` — 2 open IPS IMPOR rows (2 north + 3 south) facing each other across a `950 mm` central collaboration courtyard.
+20. `opsi-20-pentagon-roundtable-island` — Regular 5-sided pentagon console ring around a circular `Power / LAN Floor Hub` for 360° team collaboration.
+
 ## 6. Generated Artifacts
 - Base (`main`): `layout-ccr-alt1-cover-kolom.{dwg,dxf,pdf,png}`
-- Options (`options/`): `opsi-1-*` through `opsi-14-*` (`.dwg`, `.dxf`, `2400×2400 .png`)
-- Ultra-HD Comparison Sheets: `comparison-all-8-options.png` (`9900×4980`), `comparison-opsi-9-to-14.png` (`7440×4980`), `comparison-all-14-options.png` (`10360×6240`)
+- Options (`options/`): `opsi-1-*` through `opsi-20-*` (`.dwg`, `.dxf`, `2400×2400 .png`)
+- Ultra-HD Comparison Sheets: `comparison-all-8-options.png` (`9900×4980`), `comparison-opsi-9-to-14.png` (`7440×4980`), `comparison-opsi-15-to-20.png` (`7440×4980`), `comparison-all-14-options.png` (`10360×6240`), `comparison-all-20-options.png` (`10360×8300`)
