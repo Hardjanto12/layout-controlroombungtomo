@@ -29,7 +29,7 @@
 | `A-COLS-COVER` | `#800080` | Continuous | 0.25 | Cover Kolom enclosure & `AR-SAND` hatch |
 | `A-DOOR` | `#C71585` | Continuous | 0.18 | Door leaves and jambs |
 | `A-DOOR-SWING` | `#C71585` | HIDDEN | 0.13 | 90° door swing arcs |
-| `A-FURN-CCR` | `#8B3A3A` | Continuous | 0.25 | CCR EKPOR (5 desks) & CCR IMPOR (5 U-console desks) |
+| `A-FURN-CCR` | `#8B3A3A` | Continuous | 0.25 | IPS EKSPOR (5 desks) & IPS IMPOR (5 U-console / island desks) |
 | `A-FURN-ALT` | `#CC00CC` | Continuous | 0.25 | Bottom (3 desks) & right-side (1 desk) workstations |
 | `A-CHAIR-SEAT` | `#008B9E` | Continuous | 0.25 | Office chair seats (inside `CHAIR` block) |
 | `A-CHAIR-BACK` | `#CC6622` | Continuous | 0.35 | Office chair curved backrests (inside `CHAIR` block) |
@@ -42,7 +42,7 @@
 | `A-EQUIP` | `#0066CC` | Continuous | 0.25 | TV Wall, printer stations, credenza/storage zones |
 
 ## 4. Reusable Blocks
-- `CHAIR`: Office chair (`580 × 550` mm) facing `+Y` at `rotation = 0°`, inserted across all CCR EKPOR, CCR IMPOR, and Support/Alt stations.
+- `CHAIR`: Office chair (`580 × 550` mm) facing `+Y` at `rotation = 0°`, inserted across all IPS EKSPOR, IPS IMPOR, and Support/Alt stations.
 
 ## 5. Monitor-Safe Redesign Options (`options/`)
 All 8 options on branch `feat/layout-options-monitor-safety` eliminate open-back freestanding monitors while respecting the `150 mm` walls, `1050 × 1050 mm` Cover Kolom, and all 3 `900 mm` inward/outward door swing arcs:
@@ -51,7 +51,7 @@ All 8 options on branch `feat/layout-options-monitor-safety` eliminate open-back
 3. `opsi-3-cover-kolom-spine` — Vertical back-to-back island anchored to Cover Kolom south face (3 west + 2 east + 1 spare/printer) + perimeter desks.
 4. `opsi-4-alt1-backdrop-partition` — Preserves Alt-1 curved U-console with a `120 mm` thick, `1200 mm` high rear protective backdrop partition.
 5. `opsi-5-central-core-spine-pod` — Outward-facing 5-desk pod wrapping a `2400 × 350 mm` Core Spine (CPU/UPS/cable enclosure) + perimeter desks.
-6. `opsi-6-mission-control-tiered` — North-facing Mission Control rows toward north TV Wall (IMPORT/EXPORT) with a `120 mm` protective front partition behind CCR IMPOR.
+6. `opsi-6-mission-control-tiered` — North-facing Mission Control rows toward north TV Wall (IMPORT/EXPORT) with a `120 mm` protective front partition behind IPS IMPOR.
 7. `opsi-7-twin-peninsula-kolom` — Dual symmetric `2400 mm` back-to-back peninsulas (`1050 mm` central aisle) + Supervisor desk backed onto Cover Kolom + south credenza/printer zone.
 8. `opsi-8-high-capacity-3x2-island` — High-capacity 16-desk layout (5 top + 6 center 3×2 back-to-back island + 5 perimeter) with full 360° circulation (`1125 mm` side aisles).
 

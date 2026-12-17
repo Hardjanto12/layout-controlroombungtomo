@@ -2,6 +2,10 @@
 
 All notable changes to the **Layout CCR (Alt-1) with Cover Kolom** CAD project are recorded here.
 
+## [1.1.1] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
+### Changed
+- Renamed all `CCR IMPOR` and `CCR EKPOR` / `CCR EKSPOR` labels to `IPS IMPOR` and `IPS EKSPOR` across the base drawing (`layout-ccr-alt1-cover-kolom.{dwg,dxf,pdf,png}`), all 8 redesign options (`options/opsi-1-*` through `options/opsi-8-*`), `options/comparison-all-8-options.png`, and project documentation.
+
 ## [1.1.0] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
 ### Added
 - Created branch `feat/layout-options-monitor-safety` from `main` before introducing layout redesigns.
