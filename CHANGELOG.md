@@ -2,6 +2,18 @@
 
 All notable changes to the **Layout CCR (Alt-1) with Cover Kolom** CAD project are recorded here.
 
+## [1.2.0] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
+### Added
+- Drafted 6 additional monitor-safe CAD layout options (`options/opsi-9-*` through `options/opsi-14-*`, each exported as `.dwg`, `.dxf`, and `2400×2400 px` `.png`), bringing the total to **14 options**:
+  - Opsi 9: Unified IPS Hub (IPS EKSPOR 5 + IPS IMPOR 5 Back-to-Back)
+  - Opsi 10: Column-Wrapped Command Desk (3 Sisi Cover Kolom)
+  - Opsi 11: V-Wing Chevron Console + Partisi V (120cm)
+  - Opsi 12: Split-Zone L-Booth (IPS & Support Terpisah Partisi)
+  - Opsi 13: Perimeter + Meja Briefing Shift di Tengah
+  - Opsi 14: West Video-Wall Orientation (IPS IMPOR Vertikal Hadap Barat 4.1m TV Wall)
+- Generated Ultra-HD comparison sheets: `options/comparison-opsi-9-to-14.png` (`7440×4980 px`) and `options/comparison-all-14-options.png` (`10360×6240 px`).
+- Updated `README.md` and `ARCHITECTURE.md` with all 14 layout options.
+
 ## [1.1.2] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
 ### Changed
 - Re-rendered all 8 layout option previews (`options/opsi-1-*.png` through `options/opsi-8-*.png`) at native `2400×2400 px` and regenerated `options/comparison-all-8-options.png` at Ultra-HD `9900×4980 px` (1:1 without downscaling) for crisp zoom inspection.

@@ -45,7 +45,7 @@
 - `CHAIR`: Office chair (`580 × 550` mm) facing `+Y` at `rotation = 0°`, inserted across all IPS EKSPOR, IPS IMPOR, and Support/Alt stations.
 
 ## 5. Monitor-Safe Redesign Options (`options/`)
-All 8 options on branch `feat/layout-options-monitor-safety` eliminate open-back freestanding monitors while respecting the `150 mm` walls, `1050 × 1050 mm` Cover Kolom, and all 3 `900 mm` inward/outward door swing arcs:
+All 14 options on branch `feat/layout-options-monitor-safety` eliminate open-back freestanding monitors while respecting the `150 mm` walls, `1050 × 1050 mm` Cover Kolom, and all 3 `900 mm` inward/outward door swing arcs:
 1. `opsi-1-bung-tomo-back-to-back` — Back-to-back L-island anchored to left wall (4+4 island + 1 L-wing + printer) + 5 top wall desks.
 2. `opsi-2-full-perimeter-wall` — 100% perimeter wall-backed (5 top, 4 left, 3 bottom, 2 right + corner printer); open center circulation.
 3. `opsi-3-cover-kolom-spine` — Vertical back-to-back island anchored to Cover Kolom south face (3 west + 2 east + 1 spare/printer) + perimeter desks.
@@ -54,7 +54,14 @@ All 8 options on branch `feat/layout-options-monitor-safety` eliminate open-back
 6. `opsi-6-mission-control-tiered` — North-facing Mission Control rows toward north TV Wall (IMPORT/EXPORT) with a `120 mm` protective front partition behind IPS IMPOR.
 7. `opsi-7-twin-peninsula-kolom` — Dual symmetric `2400 mm` back-to-back peninsulas (`1050 mm` central aisle) + Supervisor desk backed onto Cover Kolom + south credenza/printer zone.
 8. `opsi-8-high-capacity-3x2-island` — High-capacity 16-desk layout (5 top + 6 center 3×2 back-to-back island + 5 perimeter) with full 360° circulation (`1125 mm` side aisles).
+9. `opsi-9-unified-ips-hub` — Unified IPS EKSPOR (5) + IPS IMPOR (5) back-to-back central island (`5 × 960 mm`), with 4 Support/Alt desks + printer on the north wall and credenza on the south wall.
+10. `opsi-10-column-wrapped-desk` — Wraps 3 faces (West, South, East) of the Cover Kolom as IPS IMPOR desks + 2 east-wall desks + perimeter Support/Alt desks.
+11. `opsi-11-v-wing-chevron` — Symmetrical 25° Gull-Wing / V-Chevron console facing north TV Wall with continuous `120 mm` V-backdrop partition (`T=120 cm`).
+12. `opsi-12-split-zone-l-booth` — Acoustically separated L-booth for IPS IMPOR (2 west wall + 3 south-facing against a `120 mm` zone divider partition) isolating Support/Alt circulation in the south-east zone.
+13. `opsi-13-perimeter-briefing-table` — 100% perimeter wall-backed workstations + central rounded `1400 × 900 mm` Shift Handover / Briefing Table with 4 chairs.
+14. `opsi-14-west-videowall-vertical` — Rotated west-facing orientation utilizing the unobstructed `4.4 m` left wall for a `4.1 m` Video Wall, with 5 vertical IPS IMPOR desks backed by a `120 mm` partition and a `1650 mm` central corridor.
 
 ## 6. Generated Artifacts
 - Base (`main`): `layout-ccr-alt1-cover-kolom.{dwg,dxf,pdf,png}`
-- Options (`options/`): `opsi-1-*` through `opsi-8-*` (`.dwg`, `.dxf`, `.png`) + `comparison-all-8-options.png`
+- Options (`options/`): `opsi-1-*` through `opsi-14-*` (`.dwg`, `.dxf`, `2400×2400 .png`)
+- Ultra-HD Comparison Sheets: `comparison-all-8-options.png` (`9900×4980`), `comparison-opsi-9-to-14.png` (`7440×4980`), `comparison-all-14-options.png` (`10360×6240`)
