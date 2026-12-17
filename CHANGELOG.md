@@ -2,6 +2,10 @@
 
 All notable changes to the **Layout CCR (Alt-1) with Cover Kolom** CAD project are recorded here.
 
+## [1.1.2] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
+### Changed
+- Re-rendered all 8 layout option previews (`options/opsi-1-*.png` through `options/opsi-8-*.png`) at native `2400×2400 px` and regenerated `options/comparison-all-8-options.png` at Ultra-HD `9900×4980 px` (1:1 without downscaling) for crisp zoom inspection.
+
 ## [1.1.1] - 2026-12-17 (branch `feat/layout-options-monitor-safety`)
 ### Changed
 - Renamed all `CCR IMPOR` and `CCR EKPOR` / `CCR EKSPOR` labels to `IPS IMPOR` and `IPS EKSPOR` across the base drawing (`layout-ccr-alt1-cover-kolom.{dwg,dxf,pdf,png}`), all 8 redesign options (`options/opsi-1-*` through `options/opsi-8-*`), `options/comparison-all-8-options.png`, and project documentation.
